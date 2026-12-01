@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Color"
+  short_description: "Apply colour-coded PR audit findings from Notion"
+  default_prompt: "Use $pr-color for pr-<N> <red|green|orange|blue> <number|all>."
